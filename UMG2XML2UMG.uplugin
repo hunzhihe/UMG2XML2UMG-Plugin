@@ -1,0 +1,21 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "UMG2XML2UMG",
+	"Description": "Declarative UMG construction: a WBP <-> XML DSL round trip that only ever produces engine-native widget classes",
+	"Category": "UserInterface",
+	"CreatedBy": "HunZhiHe",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{ "Name": "UMG2XML2UMG", "Type": "Runtime", "LoadingPhase": "Default" },
+		{ "Name": "UMG2XML2UMGEditor", "Type": "Editor", "LoadingPhase": "Default" }
+	]
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Vertical Name="Root" ParentClass="/Script/UMG.UserWidget">
+  <SizeBox Name="HeaderBox" Height="72">
+    <Border Name="HeaderBg" BrushColor="#FF1E1E1E" ContentPadding="16,0">
+      <Horizontal Name="HeaderRow" VAlign="Center">
+        <Text Name="Title" Text="Settings" FontSize="28"/>
+        <Spacer Name="HeaderGap" SpacerSize="1,1" Size="fill"/>
+        <Button Name="CloseButton">
+          <Text Name="CloseLabel" Text="X" FontSize="20"/>
+        </Button>
+      </Horizontal>
+    </Border>
+  </SizeBox>
+
+  <ScrollBox Name="ContentScroll" Padding="16" Size="fill">
+    <Vertical Name="ContentColumn">
+      <Text Name="Hint" Text="Apply changes?" WrapTextAt="480" Color="#FFB0B0B0"/>
+      <ProgressBar Name="LoadBar" Percent="0.35" FillColor="#FF4CAF50" Padding="0,12"/>
+    </Vertical>
+  </ScrollBox>
+</Vertical>

@@ -1,0 +1,5 @@
+#include "UMG2XML2UMG.h"
+
+DEFINE_LOG_CATEGORY(LogUmgXml);
+
+IMPLEMENT_MODULE(FDefaultModuleImpl, UMG2XML2UMG)

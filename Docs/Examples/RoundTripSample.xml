@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Vertical Name="Root">
+  <Vertical Name="MainColumn" Padding="16" VAlign="Top">
+    <Text Name="TitleText" Text="Round Trip" FontSize="32" Justification="Center"/>
+    <Horizontal Name="ButtonRow" Padding="0,12">
+      <Button Name="ConfirmButton" Color="#FF3355FF">
+        <Text Name="ConfirmLabel" Text="OK" FontSize="18"/>
+      </Button>
+      <Spacer Name="Gap" SpacerSize="16,1"/>
+      <ProgressBar Name="LoadBar" Percent="0.5" FillColor="#FF00FF00"/>
+    </Horizontal>
+    <SizeBox Name="CardBox" Width="320" Height="120">
+      <Border Name="CardBorder" BrushColor="#FF202020" ContentPadding="8">
+        <Text Name="CardText" Text="Card" ShadowColor="#80000000"/>
+      </Border>
+    </SizeBox>
+  </Vertical>
+</Vertical>
